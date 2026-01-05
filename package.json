@@ -1,11 +1,14 @@
 {
+  "homepage": "https://atheebaflah.github.io/Realestate-main",
   "name": "my-project",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predeploy":"npm run build",
     "build": "vite build",
+    "deploy":"gh-pages -d build",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest run",
